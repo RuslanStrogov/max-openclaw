@@ -60,7 +60,7 @@ function describeAccount(account: ResolvedMaxAccount, _cfg: any) {
 /**
  * The MAX Messenger channel plugin.
  */
-export const maxMessengerPlugin = createChatChannelPlugin<ResolvedMaxAccount>(({
+export const maxMessengerPlugin = createChatChannelPlugin<ResolvedMaxAccount>({
   base: {
     id: 'max-messenger',
 
@@ -161,7 +161,7 @@ export const maxMessengerPlugin = createChatChannelPlugin<ResolvedMaxAccount>(({
   },
 
   // Outbound messaging
-  outbound: {
+  outbound: ({
     base: { deliveryMode: 'direct' },
     attachedResults: {
       channel: 'max-messenger',
