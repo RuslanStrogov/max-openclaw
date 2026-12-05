@@ -90,6 +90,9 @@ openclaw plugins install ./max-openclaw
 openclaw gateway restart
 ```
 
+Пакет также публикуется в GitHub Packages (npm) как `@ruslanstrogov/max-openclaw`
+(registry `https://npm.pkg.github.com`), начиная с версии 1.1.0.
+
 ### Из исходников (для разработки)
 
 ```bash
@@ -512,6 +515,7 @@ npx vitest run --coverage
 |----------|---------|----------|
 | **CI** | push/PR в `main`, `develop` | Сборка + тесты + линтер |
 | **Release** | тег `v*` | Сборка + тесты + GitHub Release |
+| **Publish npm** | тег `v*` | Публикация `@ruslanstrogov/max-openclaw` в GitHub Packages |
 
 ### Создание релиза
 
@@ -528,6 +532,17 @@ git push origin main --tags
 ```
 
 ---
+
+## 🕓 История изменений
+
+Полный список — в [CHANGELOG.md](CHANGELOG.md). Версии сверены с git-тегами и релизами.
+
+| Версия | Дата | Главное |
+|--------|------|---------|
+| **v1.1.0** | 27.10.2026 | npm-пакет в GitHub Packages, docs-сьют, SECURITY, шаблоны, Git Workflow |
+| **v1.0.0** | 20.06.2026 | Первый релиз канала MAX для OpenClaw |
+
+`develop` (после v1.1.0): фикс рендеринга `src/channel.ts` и вызова плагина в `index.ts`, social preview.
 
 ## 📄 Лицензия
 
